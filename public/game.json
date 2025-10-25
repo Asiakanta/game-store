@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknowns Battle Ground: PUBG",
+    "coverPhoto": "https://i.ibb.co.com/8g5cp6vt/pubg.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": 4.5,
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty: Mobile",
+    "coverPhoto": "https://i.ibb.co.com/YFpQ2nc3/Call-of-Duty.png",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "Call of Duty: Mobile delivers console-quality first-person shooter action with a variety of modes, maps, and iconic weapons.",
+    "ratings": 4.6,
+    "developer": "Activision"
+  },
+  {
+    "id": "3",
+    "title": "Free Fire",
+    "coverPhoto": "https://i.ibb.co.com/tMc5hWJC/free-fire.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://ff.garena.com/",
+    "description": "Free Fire is a thrilling survival shooter with 10-minute matches and fast-paced gameplay where only one player survives.",
+    "ratings": 4.4,
+    "developer": "Garena"
+  },
+  {
+    "id": "4",
+    "title": "Mobile Legends: Bang Bang",
+    "coverPhoto": "https://i.ibb.co.com/tMsS7RLM/bang-bang.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://m.mobilelegends.com/en",
+    "description": "Mobile Legends is a popular 5v5 MOBA game where teamwork, strategy, and hero skills decide victory.",
+    "ratings": 4.3,
+    "developer": "Moonton"
+  },
+  {
+    "id": "5",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ibb.co.com/tT7RKNJT/genshin-impact-pictures.jpg",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/en/",
+    "description": "Genshin Impact is an open-world action RPG set in the fantasy world of Teyvat, filled with elemental magic and adventure.",
+    "ratings": 4.7,
+    "developer": "HoYoverse"
+  },
+  {
+    "id": "6",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co.com/FqYwg1jZ/108-Really-Good-Mobile-Games-You-Should-Download-Right-Now.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Clash of Clans is a strategy game about building villages, raising armies, and battling players across the globe.",
+    "ratings": 4.6,
+    "developer": "Supercell"
+  },
+  {
+    "id": "7",
+    "title": "Among Us",
+    "coverPhoto": "https://i.ibb.co.com/YFRPMrpH/among-us-pictures.jpg",
+    "category": "Party",
+    "downloadLink": "https://www.innersloth.com/games/among-us/",
+    "description": "Among Us is a multiplayer game of teamwork and betrayal, where players must find the impostor among their crew.",
+    "ratings": 4.2,
+    "developer": "Innersloth"
+  },
+  {
+    "id": "8",
+    "title": "Asphalt 9: Legends",
+    "coverPhoto": "https://i.ibb.co.com/PZkJbx8p/legend.jpg",
+    "category": "Racing",
+    "downloadLink": "https://asphaltlegends.com/",
+    "description": "Asphalt 9: Legends is a high-speed racing game featuring luxury cars, realistic physics, and stunning graphics.",
+    "ratings": 4.5,
+    "developer": "Gameloft"
+  },
+  {
+    "id": "9",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/YTYKL9Q1/Minecraft.png",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/en-us",
+    "description": "Minecraft is a creative sandbox game where players build, explore, and survive in infinite block-based worlds.",
+    "ratings": 4.8,
+    "developer": "Mojang Studios"
+  }
+]
